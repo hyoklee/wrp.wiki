@@ -1,6 +1,6 @@
 # AI
 
-Ollama + gpt-oss-20b
+Ollama + gpt-oss:20b
 
 ```
 >>> What is 3+3*9?
@@ -12,6 +12,14 @@ The user asks: "What is 3+3*9?" We need to compute. According to order of operat
 3 + 3 × 9 = 30
 (First compute the multiplication: 3 × 9 = 27, then add 3: 27 + 3 = 30.)[GIN] 2025/08/08 - 00:23:19 | 200 |          1m9s |       127.0.0.1 | POST     "/api/chat"
 ```
+
+On master, these work:
+```
+$ollama serve
+$ollama list
+```
+
+Configure goose to use ollama. Use `gpt-oss:20b` as model.
 
 # Data
 

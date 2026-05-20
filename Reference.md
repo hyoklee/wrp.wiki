@@ -18,4 +18,5 @@
 * [Parquet File Format](https://parquet.apache.org/docs/file-format/)
 * [RDMA Explained](https://www.digitalocean.com/community/conceptual-articles/rdma-high-performance-networking)
 * [Ray Memory Management](https://docs.ray.io/en/latest/ray-core/scheduling/memory-management.html)
+* [UnifyFS](https://github.com/LLNL/UnifyFS)
 * [URI Schemes](https://www.iana.org/assignments/uri-schemes/uri-schemes.xhtml)

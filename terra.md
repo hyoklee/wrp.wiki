@@ -62,6 +62,11 @@ The IOWarp runtime and tools must be installed. Verify these executables are ava
 - `chimaera_compose` - Creates ChiMod containers from YAML config
 - `wrp_cae_omni` - Processes OMNI files for data assimilation
 
+
+Use `/home/hyoklee/bin/core` as a reference build extraction.
+Activate `iowarp-build` conda environment
+to find and load build dependencies.
+
 ### Build Directory
 
 The build directory should contain:
@@ -362,8 +367,3 @@ Once all tests succeed, summarize the results in the `terra_result.md` file.
 - [Recommendations]
 ```
 
-## Reference Documentation
-
-- [OMNI File Format](../core.20251230/context-assimilation-engine/docs/omni.md)
-- [CAE Launch Guide](../core.20251230/context-assimilation-engine/docs/launch.md)
-- [Distributed Test README](../core.20251230/context-transfer-engine/test/unit/distributed/README.md)
